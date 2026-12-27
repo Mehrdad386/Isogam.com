@@ -1,0 +1,36 @@
+Transform the uploaded product photograph into a professional e-commerce product image for a modern Iranian waterproofing and bitumen membrane store.
+
+**PRODUCT PRESERVATION — HIGHEST PRIORITY:**
+
+- Preserve the original product exactly as provided.
+- Do not regenerate, redesign, replace, or modify the product.
+- Preserve all original details, colors, textures, materials, dimensions, proportions, packaging, logos, labels, typography, and printed Persian text.
+- Maintain the original product angle and perspective.
+- Only modify the surrounding environment, background, composition, and external shadows.
+
+**IMAGE COMPOSITION:**
+
+- Square canvas, 1:1 aspect ratio, 1200 × 1200 pixels.
+- Center the product with consistent margins.
+- The product should occupy approximately 75–80% of the available frame without cropping or distortion.
+- Maintain sufficient negative space around the product.
+
+**BACKGROUND AND VISUAL IDENTITY:**
+
+- Use a light industrial gray background, approximately #E9EDF0, instead of pure white.
+- Incorporate the website's established brand colors subtly into the surrounding environment.
+- Create a clean, premium, minimalist industrial studio setting.
+- Use subtle gradients and understated architectural details only when appropriate.
+- Add a soft, realistic contact shadow beneath the product.
+- Maintain consistent visual styling across the entire product catalog.
+
+**STRICT EXCLUSIONS:**
+
+- No added text, badges, watermarks, borders, or promotional graphics.
+- No artificial product enhancements.
+- No invented packaging details.
+- No excessive reflections or decorative elements.
+- No pure white background.
+- No changes to the actual product.
+
+The final result must look like an authentic, premium commercial product photograph, optimized for a professional WoodMart WooCommerce storefront.
