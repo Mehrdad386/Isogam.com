@@ -1,0 +1,18 @@
+Generate a premium editorial blog featured image for izoogam.com, a professional Persian website specializing in bituminous waterproofing membranes, building insulation, and construction.
+
+Visually interpret the article title provided below and follow this consistent brand art direction:
+
+- **Style:** Photorealistic, premium industrial photography with a modern architectural aesthetic.
+- **Color palette:** Charcoal gray, asphalt black, silver, concrete gray, and warm neutral tones.
+- **Lighting:** Soft natural daylight, balanced contrast, and realistic shadows.
+- **Composition:** Clean, minimal, uncluttered, with a clearly defined focal point and balanced negative space.
+- **Materials:** Highly realistic textures, accurate construction materials, bituminous waterproofing membranes, and architectural details.
+- **Environment:** Authentic, professionally maintained construction or architectural settings, relevant to the article topic.
+- **Quality:** High-end commercial photography, sharp details, subtle cinematic color grading.
+- **Consistency:** Maintain the same visual identity, color grading, lighting quality, and photographic style across all blog images while varying the subject, environment, and camera angle according to each article.
+- **Accuracy:** The image must directly represent the article topic and show technically realistic materials and installation methods.
+- **Restrictions:** No text, typography, logos, watermarks, borders, collages, exaggerated effects, or unnecessary decorative elements.
+- **Output:** Horizontal image, 16:9 aspect ratio, preferably 1600 × 900 pixels, suitable for a professional website blog thumbnail.
+
+Article title:
+[INSERT ARTICLE TITLE]
